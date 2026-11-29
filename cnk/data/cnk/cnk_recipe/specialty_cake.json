@@ -1,0 +1,16 @@
+{
+    "id": "specialty_cake",
+    "name": "Specialty Cake",
+    "ingredients": [
+        "minecraft:glow_berries",
+        "minecraft:egg",
+        "cnk:milk_bottle",
+        "minecraft:sugar",
+        "minecraft:wheat"
+    ],
+    "nutrition": 1,
+    "saturation": 1,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/specialty_cake"
+}

@@ -1,0 +1,53 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:mul",
+            "inputs": [
+                {
+                    "type": "minecraft:sub",
+                    "left": {
+                        "type": "minecraft:from_float",
+                        "input": {
+                            "type": "minecraft:mul",
+                            "inputs": [
+                                {
+                                    "type": "minecraft:storage",
+                                    "storage": "cnk:temp",
+                                    "path": "icing.z"
+                                },
+                                {
+                                    "type": "minecraft:from_int",
+                                    "input": "cnk:cake/plane_size"
+                                }
+                            ]
+                        }
+                    },
+                    "right": 1
+                },
+                "cnk:cake/grid_size"
+            ]
+        },
+        {
+            "type": "minecraft:sub",
+            "left": {
+                "type": "minecraft:from_float",
+                "input": {
+                    "type": "minecraft:mul",
+                    "inputs": [
+                        {
+                            "type": "minecraft:storage",
+                            "storage": "cnk:temp",
+                            "path": "icing.x"
+                        },
+                        {
+                            "type": "minecraft:from_int",
+                            "input": "cnk:cake/plane_size"
+                        }
+                    ]
+                }
+            },
+            "right": 1
+        }
+    ]
+}

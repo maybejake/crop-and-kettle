@@ -88,6 +88,10 @@ scoreboard objectives add cnk.feast_time dummy
 
 scoreboard objectives add cnk.trade_reset_time dummy
 
+scoreboard objectives add cnk.food food
+
+scoreboard objectives add cnk.bites dummy
+
 # statistics
 scoreboard objectives add cnk.statistic.food_cooked dummy
 scoreboard objectives add cnk.statistic.food_mixed dummy

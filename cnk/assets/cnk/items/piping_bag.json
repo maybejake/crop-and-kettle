@@ -1,0 +1,21 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "cnk:item/piping_bag/bag"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "cnk:item/piping_bag/tip",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -1
+          }
+        ]
+      }
+    ]
+  }
+}

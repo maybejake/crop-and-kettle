@@ -143,6 +143,10 @@
     },
     {
       "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/white"
+    },
+    {
+      "type": "unjank:loot",
       "loot": "cnk:other/distiller_book"
     },
     {
