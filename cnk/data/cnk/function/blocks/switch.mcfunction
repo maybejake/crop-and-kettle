@@ -15,5 +15,6 @@ execute if data storage cnk:temp block.data.components."minecraft:custom_data".c
 execute if data storage cnk:temp block.data.components."minecraft:custom_data".cnk.block{type:"gift"} run return run function cnk:gift/place
 execute if data storage cnk:temp block.data.components."minecraft:custom_data".cnk.block{type:"hollow_vessel"} run return run function cnk:hollow_vessel/place
 execute if data storage cnk:temp block.data.components."minecraft:custom_data".cnk.block{type:"picnic_basket"} run return run function cnk:picnic_basket/place
+execute if data storage cnk:temp block.data.components."minecraft:custom_data".cnk.block{type:"specialty_cake"} run return run function cnk:specialty_cake/place
 
 function #cnk:addons/blocks/switch

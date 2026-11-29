@@ -1,0 +1,74 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:storage",
+            "storage": "cnk:temp",
+            "path": "icing.index"
+        },
+        {
+            "type": "minecraft:conditional",
+            "condition": {
+                "type": "minecraft:int_value_check",
+                "test": {
+                    "min": 44
+                },
+                "value": {
+                    "type": "minecraft:storage",
+                    "storage": "cnk:temp",
+                    "path": "icing.index"
+                }
+            },
+            "on_true": -1,
+            "on_false": 0
+        },
+        {
+            "type": "minecraft:conditional",
+            "condition": {
+                "type": "minecraft:int_value_check",
+                "test": {
+                    "min": 53
+                },
+                "value": {
+                    "type": "minecraft:storage",
+                    "storage": "cnk:temp",
+                    "path": "icing.index"
+                }
+            },
+            "on_true": -1,
+            "on_false": 0
+        },
+        {
+            "type": "minecraft:conditional",
+            "condition": {
+                "type": "minecraft:int_value_check",
+                "test": {
+                    "min": 59
+                },
+                "value": {
+                    "type": "minecraft:storage",
+                    "storage": "cnk:temp",
+                    "path": "icing.index"
+                }
+            },
+            "on_true": -4,
+            "on_false": 0
+        },
+        {
+            "type": "minecraft:conditional",
+            "condition": {
+                "type": "minecraft:int_value_check",
+                "test": {
+                    "min": 63
+                },
+                "value": {
+                    "type": "minecraft:storage",
+                    "storage": "cnk:temp",
+                    "path": "icing.index"
+                }
+            },
+            "on_true": -2,
+            "on_false": 0
+        }
+    ]
+}

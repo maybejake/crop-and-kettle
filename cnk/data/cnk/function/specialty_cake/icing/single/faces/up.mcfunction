@@ -1,0 +1,2 @@
+data modify storage cnk:temp icing.index set compute default integer cnk:cake/up
+function cnk:specialty_cake/icing/single/faces/set_color with storage cnk:temp icing

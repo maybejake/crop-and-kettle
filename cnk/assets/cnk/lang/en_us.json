@@ -155,6 +155,7 @@
   "item.cnk.party_hat": "Party Hat",
   "item.cnk.party_hat.tooltip": "+%s Party",
   "item.cnk.party_hat.special": "Experimental Party Hat",
+  "item.cnk.piping_bag": "Piping Bag",
   
   "container.cnk.picnic_basket.itemCount": "%s x%s",
   "container.cnk.picnic_basket.more": "and %s more...",
