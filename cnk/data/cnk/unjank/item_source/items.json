@@ -143,10 +143,6 @@
     },
     {
       "type": "unjank:loot",
-      "loot": "cnk:other/piping_bag/white"
-    },
-    {
-      "type": "unjank:loot",
       "loot": "cnk:other/distiller_book"
     },
     {
@@ -388,6 +384,70 @@
     {
       "type": "unjank:loot",
       "loot": "cnk:zzz_secret/mr_kettle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/white"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/orange"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/magenta"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/light_blue"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/yellow"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/lime"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/pink"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/gray"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/light_gray"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/cyan"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/purple"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/blue"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/brown"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/green"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/red"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/piping_bag/black"
     }
   ]
 }
