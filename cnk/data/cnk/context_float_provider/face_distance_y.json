@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:abs",
+  "input": {
+    "type": "sub",
+    "left": {
+      "type": "storage",
+      "storage": "cnk.iris:output",
+      "path": "TargetPosition.point[1]"
+    },
+    "right": 0.5
+  }
+}
