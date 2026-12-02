@@ -1,1 +1,1 @@
-$data modify storage cnk:cookbook database.$(uid) set value {}
+$data modify storage cnk:cookbook database.$(key) set value {}

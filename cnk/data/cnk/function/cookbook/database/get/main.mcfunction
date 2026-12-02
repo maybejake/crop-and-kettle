@@ -1,3 +1,4 @@
-data remove storage cnk:temp database
-execute store result storage cnk:temp database.uid int 1 run scoreboard players get @s cnk.uid
-return run function cnk:cookbook/database/get/macro with storage cnk:temp database
+data modify storage cnk:temp database.player_data set value {}
+
+function cnk:cookbook/database/get_key
+function cnk:cookbook/database/get/macro with storage cnk:temp database

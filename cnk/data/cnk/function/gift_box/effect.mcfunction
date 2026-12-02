@@ -11,7 +11,8 @@ data modify storage cnk:temp gift_box.color set from entity @s SelectedItem.comp
 data modify storage cnk:temp gift_box.colors prepend from storage cnk:temp gift_box.color
 data modify storage cnk:temp gift_box.item set from entity @s equipment.offhand
 
-function cnk:gift_box/get_name
+function cnk:loot_table/to_data {loot_table:"cnk:technical/player_head"}
+data modify storage cnk:temp gift_box.name set from storage cnk:temp loot_table.output.components."minecraft:profile".name
 
 item replace entity @s weapon.offhand with minecraft:air
 

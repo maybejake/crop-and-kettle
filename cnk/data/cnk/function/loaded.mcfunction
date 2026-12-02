@@ -111,3 +111,6 @@ execute unless data storage cnk:admin settings.days_in_a_year run data modify st
 
 # set fizz trade reset time to 3 days by default
 execute unless score $trade_reset_time cnk.dummy matches 1.. run scoreboard players set $trade_reset_time cnk.dummy 3
+
+# setup yellow shulker box
+function cnk:yellow_shulker_box

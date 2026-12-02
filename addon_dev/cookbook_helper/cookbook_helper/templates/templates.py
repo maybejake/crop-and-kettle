@@ -41,7 +41,6 @@ toast = """{
 """
 
 grant_flag = """function cnk:cookbook/database/set/main {flag:"%(type)s.%(namespace)s.%(name)s"}
-execute if score $set_success cnk.dummy matches 0 run return run advancement revoke @s only cnk:cookbook/%(name)s/item
 
 advancement grant @s[tag=!cnk.cookbook_unlock,tag=!cnk.no_toasts] only cnk:cookbook/%(name)s/toast"""
 

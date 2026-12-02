@@ -1,4 +1,5 @@
-function cnk:treat_basket/effects/doppelganger/get_name
+function cnk:loot_table/to_data {loot_table:"cnk:technical/player_head"}
+data modify storage cnk:temp doppelganger.name set from storage cnk:temp loot_table.output.components."minecraft:profile".name
 
 function cnk:treat_basket/effects/doppelganger/summon with storage cnk:temp doppelganger
 

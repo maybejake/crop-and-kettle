@@ -1,5 +1,4 @@
-# get the color of the piping bag
-execute as @p[tag=cnk.interact_specialty_cake,distance=..20] run function cnk:specialty_cake/icing/get_color
+execute as @p[tag=cnk.interact_specialty_cake,distance=..20] run function cnk:specialty_cake/icing/base_layer/as_icer
 
 data modify storage cnk:temp icing.colors set value []
 
