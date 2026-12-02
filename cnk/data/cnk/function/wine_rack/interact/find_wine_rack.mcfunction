@@ -1,0 +1,4 @@
+execute positioned ~ ~ ~-0.51 as @e[type=minecraft:item_display,tag=cnk.wine_rack,distance=..0.1] at @s run return run function cnk:wine_rack/interact/direction/south
+execute positioned ~ ~ ~0.51 as @e[type=minecraft:item_display,tag=cnk.wine_rack,distance=..0.1] at @s run return run function cnk:wine_rack/interact/direction/north
+execute positioned ~-0.51 ~ ~ as @e[type=minecraft:item_display,tag=cnk.wine_rack,distance=..0.1] at @s run return run function cnk:wine_rack/interact/direction/west
+execute positioned ~0.51 ~ ~ as @e[type=minecraft:item_display,tag=cnk.wine_rack,distance=..0.1] at @s run return run function cnk:wine_rack/interact/direction/east

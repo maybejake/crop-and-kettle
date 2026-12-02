@@ -18,6 +18,6 @@
     }
   },
   "rewards": {
-    "function": "cnk:wine_rack/interact/block"
+    "function": "cnk:wine_rack/interact/main"
   }
 }
