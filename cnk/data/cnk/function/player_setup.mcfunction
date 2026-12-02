@@ -1,5 +1,2 @@
 #enable triggers
-scoreboard players enable @a cnk.settings
-
-#give uid
-function cnk:cookbook/database/generate_uid
+scoreboard players enable @s cnk.settings

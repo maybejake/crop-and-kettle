@@ -52,7 +52,7 @@ data merge storage cnk:temp { \
 }
 
 #get player data
-execute unless function cnk:cookbook/database/get/main run return fail
+function cnk:cookbook/database/get/main
 
 execute at @s run playsound item.book.page_turn neutral @s ~ ~ ~ 1 1
 
