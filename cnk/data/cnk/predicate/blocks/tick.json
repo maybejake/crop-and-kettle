@@ -3,6 +3,7 @@
   "terms": [
     "cnk:blocks/always_ticking",
     "cnk:blocks/air_base",
-    "cnk:blocks/barrier_base"
+    "cnk:blocks/barrier_base",
+    "cnk:blocks/wine_rack"
   ]
 }
