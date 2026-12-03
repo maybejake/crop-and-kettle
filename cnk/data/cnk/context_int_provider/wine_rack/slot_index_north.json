@@ -21,7 +21,10 @@
       "condition": {
         "type": "minecraft:all_of",
         "terms": [
-          "cnk:face_x",
+          {
+            "type": "minecraft:inverted",
+            "term": "cnk:face_x"
+          },
           {
             "type": "minecraft:float_value_check",
             "value": "cnk:face_distance_x",
@@ -37,10 +40,7 @@
       "condition": {
         "type": "minecraft:all_of",
         "terms": [
-          {
-            "type": "minecraft:inverted",
-            "term": "cnk:face_x"
-          },
+          "cnk:face_x",
           {
             "type": "minecraft:float_value_check",
             "value": "cnk:face_distance_x",
