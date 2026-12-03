@@ -1,0 +1,11 @@
+execute if entity @s[tag=cnk.cutting_board] run return run function cnk:cutting_board/tick
+execute if entity @s[tag=cnk.mixing_bowl] run return run function cnk:mixing_bowl/tick
+execute if entity @s[tag=cnk.mr_kettle] run return run function cnk:mr_kettle/tick
+execute if entity @s[tag=cnk.candy_bowl] run return run function cnk:candy_bowl/tick
+execute if entity @s[tag=cnk.scarecrow] run return run function cnk:scarecrow/tick
+execute if entity @s[tag=cnk.cornucopia] run return run function cnk:cornucopia/tick
+execute if entity @s[tag=cnk.plate] run return run function cnk:plate/tick
+execute if entity @s[tag=cnk.gift] run return run function cnk:gift/tick
+execute if entity @s[tag=cnk.hollow_vessel] run return run function cnk:hollow_vessel/tick
+execute if entity @s[tag=cnk.picnic_basket] run return run function cnk:picnic_basket/tick
+execute if entity @s[tag=cnk.specialty_cake] run return run function cnk:specialty_cake/tick

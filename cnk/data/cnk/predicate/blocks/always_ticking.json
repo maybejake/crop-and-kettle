@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:entity_tags": {
+      "any_of": [
+        "cnk.cooking_pot",
+        "cnk.distiller",
+        "cnk.faucet",
+        "cnk.calendar",
+        "cnk.wreath",
+        "cnk.mixing",
+        "cnk.gift_open",
+        "cnk.hollow_vessel_filled",
+        "cnk.booze_head",
+        "cnk.lectern_book"
+      ]
+    }
+  }
+}

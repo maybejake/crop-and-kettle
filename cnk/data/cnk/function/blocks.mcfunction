@@ -1,8 +1,3 @@
-execute if entity @s[tag=cnk.cooking_pot] run return run function cnk:cooking_pot/tick
-execute if entity @s[tag=cnk.cutting_board] run return run function cnk:cutting_board/tick
-execute if entity @s[tag=cnk.mixing_bowl] run return run function cnk:mixing_bowl/tick
-execute if entity @s[tag=cnk.faucet] run return run function cnk:faucet/tick
-execute if entity @s[tag=cnk.distiller] run return run function cnk:distiller/tick
 execute if entity @s[tag=cnk.basin] run return run function cnk:basin/tick
 execute if entity @s[tag=cnk.calendar] run return run function cnk:calendar/tick
 execute if entity @s[tag=cnk.mr_kettle] run return run function cnk:mr_kettle/tick

@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:entity_tags": {
+          "any_of": [
+            "cnk.cutting_board",
+            "cnk.mixing_bowl",
+            "cnk.mr_kettle",
+            "cnk.candy_bowl",
+            "cnk.scarecrow",
+            "cnk.cornucopia",
+            "cnk.plate",
+            "cnk.gift",
+            "cnk.hollow_vessel",
+            "cnk.picnic_basket",
+            "cnk.specialty_cake"
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:any_of",
+      "terms": [
+        {
+          "type": "minecraft:inverted",
+            "term": {
+            "type": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "#cnk:air"
+              }
+            }
+          }
+        },
+        {
+          "type": "minecraft:location_check",
+          "offsetY": -1,
+          "predicate": {
+            "block": {
+              "blocks": "#cnk:air"
+            }
+          }
+        },
+        {
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "cnk.hit_count": {
+              "min": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
