@@ -25,5 +25,5 @@ data modify entity @s item.components."minecraft:bundle_contents" set from stora
 playsound cnk:item.spirit_sprite.use player @a ~ ~ ~ 1 1
 playsound cnk:block.wine_rack.spirited player @a ~ ~ ~ 1 1
 
-item replace entity @p[tag=cnk.interact_wine_rack,distance=..20] weapon.mainhand with air
+execute as @p[tag=cnk.interact_wine_rack,distance=..20] run item modify entity @s[gamemode=!creative] weapon.mainhand {"type":"minecraft:set_count","count":-1,"add":true}
 scoreboard players add @p[tag=cnk.interact_wine_rack,distance=..20] cnk.statistic.sprites_used 1
