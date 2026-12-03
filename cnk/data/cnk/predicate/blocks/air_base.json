@@ -7,17 +7,7 @@
       "predicate": {
         "minecraft:entity_tags": {
           "any_of": [
-            "cnk.cutting_board",
-            "cnk.mixing_bowl",
-            "cnk.mr_kettle",
-            "cnk.candy_bowl",
-            "cnk.scarecrow",
-            "cnk.cornucopia",
-            "cnk.plate",
-            "cnk.gift",
-            "cnk.hollow_vessel",
-            "cnk.picnic_basket",
-            "cnk.specialty_cake"
+            "cnk.ticking.air_base"
           ]
         }
       }
