@@ -1,7 +1,8 @@
 data remove storage cnk:temp durability
 
 # get data
-function cnk:loot_table/to_data {loot_table:"cnk:technical/get_slot/offhand"}
+item replace block -30000000 37 1608 container.0 from entity @s weapon.offhand
+data modify storage cnk:temp durability.item set from block -30000000 37 1608 Items[0]
 
 # get damage
 function cnk:durability/get_damage
