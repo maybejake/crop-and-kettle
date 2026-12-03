@@ -1,2 +1,2 @@
-function cnk:loot_table/to_data {loot_table:"cnk:technical/get_slot/mainhand"}
-data modify storage cnk:temp icing.color set from storage cnk:temp loot_table.output.components."minecraft:dyed_color"
+item replace block -30000000 37 1608 container.0 from entity @s weapon.mainhand
+data modify storage cnk:temp icing.color set from block -30000000 37 1608 Items[0].components."minecraft:dyed_color"
