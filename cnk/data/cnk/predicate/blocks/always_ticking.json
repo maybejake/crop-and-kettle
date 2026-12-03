@@ -3,7 +3,7 @@
   "entity": "this",
   "predicate": {
     "minecraft:entity_tags": {
-      "any_of": [
+      "all_of": [
         "cnk.ticking.always"
       ]
     }
