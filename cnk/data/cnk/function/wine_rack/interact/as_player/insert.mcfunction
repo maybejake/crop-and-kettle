@@ -1,5 +1,5 @@
-function cnk:loot_table/to_data {loot_table:"cnk:technical/get_slot/mainhand"}
-data modify storage cnk:temp wine_rack.insert set from storage cnk:temp loot_table.output
+item replace block -30000000 37 1608 container.0 from entity @s weapon.mainhand
+data modify storage cnk:temp wine_rack.insert set from block -30000000 37 1608 Items[0]
 
 item replace entity @s[gamemode=!creative] weapon.mainhand with minecraft:air
 
