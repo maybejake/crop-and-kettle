@@ -5,7 +5,7 @@ $loot spawn ~ ~0.3 ~ loot {\
       "entries": [ \
         { \
           "type": "minecraft:item", \
-          "name": "minecraft:player_head", \
+          "name": "$(id)", \
           "modifier": [ \
             {"type": "minecraft:set_components", "components": $(components)}, \
             {"type": "minecraft:set_components", "components": {"minecraft:profile":{"texture":"cnk:block/transparent_head"},"!minecraft:equippable":{},"minecraft:max_stack_size":1}} \

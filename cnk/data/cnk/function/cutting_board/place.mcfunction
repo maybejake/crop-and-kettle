@@ -1,5 +1,3 @@
-execute align xyz positioned ~0.5 ~ ~0.5 if entity @e[type=minecraft:item_display,tag=smithed.block,distance=..0.5,limit=1] run return run loot spawn ~ ~ ~ loot cnk:tools/calendar
-
 playsound minecraft:block.bamboo_wood.place block @a ~ ~ ~ 1 2
 
 data modify storage cnk:temp rotation set value 0
