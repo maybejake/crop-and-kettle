@@ -1,3 +1,5 @@
+execute unless score @s cnk.bites matches 1.. run function cnk:specialty_cake/break/drop with entity @s item
+
 execute on passengers run kill @s
 kill @s
 
