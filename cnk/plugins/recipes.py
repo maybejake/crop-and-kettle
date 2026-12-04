@@ -520,6 +520,15 @@ def generate_grant_code(ctx: Context, recipe: Recipe):
 
 def generate_page_register(ctx: Context, recipe: Recipe):
     """Generate a page register function for a recipe and add it to the correct function tag"""
+    # Append to function tag
+    function_tag = ctx.data.function_tags[f"cnk:cookbook/{recipe.category}"].data
+    function_tag["values"].append(f"cnk:cookbook/pages/{recipe.id}/register")
+    ctx.data[f"cnk:cookbook/{recipe.category}"] = FunctionTag(function_tag)
+
+    if ctx.data.functions.get(f"cnk:cookbook/pages/{recipe.id}/register"):
+        # register function already exists, don't add it
+        return
+
     register_function = [
         "execute store result storage cnk:temp register.page_number int 1 run scoreboard players get $global_cookbook_page cnk.dummy",
         f"data modify storage cnk:temp register.tool set value 'cnk.{recipe.tool}'",
@@ -551,11 +560,6 @@ def generate_page_register(ctx: Context, recipe: Recipe):
     ])
 
     ctx.data[f"cnk:cookbook/pages/{recipe.id}/register"] = Function(register_function)
-
-    # Append to function tag
-    function_tag = ctx.data.function_tags[f"cnk:cookbook/{recipe.category}"].data
-    function_tag["values"].append(f"cnk:cookbook/pages/{recipe.id}/register")
-    ctx.data[f"cnk:cookbook/{recipe.category}"] = FunctionTag(function_tag)
 
 
 def generate_fizz_trade(ctx: Context, recipe: Recipe):
