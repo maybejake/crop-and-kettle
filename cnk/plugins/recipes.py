@@ -226,19 +226,23 @@ def generate_loot_table(ctx: Context, recipe: Recipe) -> str:
 
 def generate_texture_files(ctx: Context, recipe: Recipe):
     """Generate texture files for a recipe including item model and item definition"""
-    ctx.assets[f"cnk:{recipe.id}"] = ItemModel({
-        "model": {
-            "type": "minecraft:model",
-            "model": f"cnk:item/{recipe.id}"
-        }
-    })
 
-    ctx.assets[f"cnk:item/{recipe.id}"] = Model({
-        "parent": "minecraft:item/generated",
-        "textures": {
-            "layer0": f"cnk:item/{recipe.id}"
-        }
-    })
+    if not ctx.assets.item_models.get(f"cnk:{recipe.id}"):
+        ctx.assets[f"cnk:{recipe.id}"] = ItemModel({
+            "model": {
+                "type": "minecraft:model",
+                "model": f"cnk:item/{recipe.id}"
+            }
+        })
+
+
+    if not ctx.assets.models.get(f"cnk:item/{recipe.id}"):
+        ctx.assets[f"cnk:item/{recipe.id}"] = Model({
+            "parent": "minecraft:item/generated",
+            "textures": {
+                "layer0": f"cnk:item/{recipe.id}"
+            }
+        })
 
 
 def add_translation(ctx: Context, recipe: Recipe):
