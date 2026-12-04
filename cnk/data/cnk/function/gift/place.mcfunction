@@ -1,3 +1,5 @@
+execute align xyz positioned ~0.5 ~ ~0.5 if entity @e[type=minecraft:item_display,tag=smithed.block,distance=..0.5,limit=1] run return run function cnk:gift/break/macro with storage cnk:temp block.data
+
 data modify storage cnk:temp gift.block set from storage cnk:temp block.data
 data modify storage cnk:temp gift.extra_tags set from storage cnk:temp extra_tags
 
