@@ -1,3 +1,5 @@
+execute align xyz positioned ~0.5 ~ ~0.5 if entity @e[type=minecraft:item_display,tag=smithed.block,distance=..0.5,limit=1] run return run function cnk:blocks/fail with block ~ ~ ~
+
 function cnk:blocks/rotation
 
 data modify storage cnk:temp item_name set from block ~ ~ ~ components."minecraft:item_name"
