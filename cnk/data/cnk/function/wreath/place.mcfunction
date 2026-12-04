@@ -1,5 +1,3 @@
-execute align xyz positioned ~0.5 ~ ~0.5 if entity @e[type=minecraft:item_display,tag=smithed.block,distance=..0.5,limit=1] run return run loot spawn ~ ~ ~ loot cnk:other/wreath
-
 data modify storage cnk:temp rotation set value 0
 execute if score $rotation cnk.dummy matches 1350..1800 align xyz run data modify storage cnk:temp rotation set value 180
 execute if score $rotation cnk.dummy matches -1800..-1350 align xyz run data modify storage cnk:temp rotation set value 180
