@@ -1,0 +1,11 @@
+{
+  "type": "float_value_check",
+  "value": {
+    "type": "storage",
+    "storage": "cnk.iris:output",
+    "path": "TargetPosition.point[2]"
+  },
+  "test": {
+    "min": 0.5
+  }
+}

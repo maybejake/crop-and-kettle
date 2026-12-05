@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:number_dispatcher",
+  "cases": [
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          "cnk:face_y",
+          {
+            "type": "minecraft:float_value_check",
+            "value": "cnk:face_distance_y",
+            "test": {
+              "min": "cnk:face_distance_z"
+            }
+          }
+        ]
+      },
+      "value": 0
+    },
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:inverted",
+            "term": "cnk:face_z"
+          },
+          {
+            "type": "minecraft:float_value_check",
+            "value": "cnk:face_distance_z",
+            "test": {
+              "min": "cnk:face_distance_y"
+            }
+          }
+        ]
+      },
+      "value": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          "cnk:face_z",
+          {
+            "type": "minecraft:float_value_check",
+            "value": "cnk:face_distance_z",
+            "test": {
+              "min": "cnk:face_distance_y"
+            }
+          }
+        ]
+      },
+      "value": 2
+    },
+    {
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:inverted",
+            "term": "cnk:face_y"
+          },
+          {
+            "type": "minecraft:float_value_check",
+            "value": "cnk:face_distance_y",
+            "test": {
+              "min": "cnk:face_distance_z"
+            }
+          }
+        ]
+      },
+      "value": 3
+    }
+  ]
+}
