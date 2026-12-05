@@ -1,9 +1,10 @@
+execute if entity @s[tag=cnk.wine_rack] rotated as @s positioned ^ ^ ^-0.51 run return run function cnk:wine_rack/tick
 execute if entity @s[tag=cnk.cooking_pot] run return run function cnk:cooking_pot/tick
 execute if entity @s[tag=cnk.cutting_board] run return run function cnk:cutting_board/tick
 execute if entity @s[tag=cnk.mixing_bowl] run return run function cnk:mixing_bowl/tick
-execute if entity @s[tag=cnk.faucet] run return run function cnk:faucet/tick
 execute if entity @s[tag=cnk.distiller] run return run function cnk:distiller/tick
 execute if entity @s[tag=cnk.basin] run return run function cnk:basin/tick
+execute if entity @s[tag=cnk.faucet] run return run function cnk:faucet/tick
 execute if entity @s[tag=cnk.calendar] run return run function cnk:calendar/tick
 execute if entity @s[tag=cnk.mr_kettle] run return run function cnk:mr_kettle/tick
 execute if entity @s[tag=cnk.candy_bowl] run return run function cnk:candy_bowl/tick
@@ -18,6 +19,5 @@ execute if entity @s[tag=cnk.lectern_book] run return run function cnk:lectern/t
 execute if entity @s[tag=cnk.hollow_vessel] run return run function cnk:hollow_vessel/tick
 execute if entity @s[tag=cnk.picnic_basket] run return run function cnk:picnic_basket/tick
 execute if entity @s[tag=cnk.specialty_cake] run return run function cnk:specialty_cake/tick
-execute if entity @s[tag=cnk.wine_rack] rotated as @s positioned ^ ^ ^-0.51 run return run function cnk:wine_rack/tick
 
 function #cnk:addons/blocks/tick
