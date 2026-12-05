@@ -10,3 +10,5 @@ item modify entity @s contents {type:"minecraft:set_components",components:{"min
 item modify entity @s contents {type:"minecraft:set_custom_data",tag:{cnk:{block:{waxed:true}}}}
 
 tag @s add cnk.specialty_cake.waxed
+
+advancement grant @p[tag=cnk.interact_specialty_cake,distance=..20] only cnk:visible/wax_cake

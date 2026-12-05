@@ -13,7 +13,7 @@
     "hidden": false,
     "frame": "challenge"
   },
-  "parent": "cnk:visible/root",
+  "parent": "cnk:visible/cookbook",
   "criteria": {
     "cnk:candy": {
       "trigger": "minecraft:inventory_changed",
