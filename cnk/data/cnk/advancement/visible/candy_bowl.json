@@ -12,7 +12,7 @@
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "cnk:visible/cooking_pot",
+  "parent": "cnk:visible/root",
   "criteria": {
     "": {
       "trigger": "minecraft:inventory_changed",

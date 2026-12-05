@@ -12,7 +12,7 @@
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "cnk:visible/root",
+  "parent": "cnk:visible/cookbook",
   "criteria": {
     "cnk:chef_hat": {
       "trigger": "minecraft:inventory_changed",

@@ -9,3 +9,5 @@ setblock ~ ~ ~ minecraft:air replace
 
 # if we found the cake, get piping bag colour
 execute if score $distance cnk.dummy <= $max_distance cnk.dummy run function cnk:specialty_cake/icing/get_color
+
+advancement grant @s only cnk:visible/piping_bag

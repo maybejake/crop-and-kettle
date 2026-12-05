@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:item_model": "cnk:specialty_cake"
+      }
+    },
+    "title": {"translate":"advancement.cnk.specialty_cake.name","fallback":"Pâtissier"},
+    "description": [{"translate":"advancement.cnk.specialty_cake.desc","fallback":"Place a specialty cake"},{"text":"\n\n"},{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "cnk:visible/cooking_pot",
+  "criteria": {
+    "": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
