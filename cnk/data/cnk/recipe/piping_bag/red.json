@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cnk:piping_bag",
+  "ingredients": [
+    "minecraft:sugar",
+    "minecraft:milk_bucket",
+    "minecraft:red_dye",
+    "minecraft:bundle"
+  ],
+  "result": {
+    "id": "minecraft:leather_horse_armor",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {"translate":"item.cnk.piping_bag","fallback":"Piping Bag"},
+      "minecraft:item_model": "cnk:piping_bag",
+      "minecraft:custom_data": {"cnk":{"piping_bag":true},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
+      "minecraft:max_stack_size": 1,
+      "!minecraft:equippable": {},
+      "!minecraft:attribute_modifiers": {},
+      "!minecraft:repairable": {},
+      "!minecraft:enchantable": {},
+      "!minecraft:consumable":{},
+      "minecraft:tooltip_display": {"hidden_components":["minecraft:dyed_color"]},
+      "minecraft:lore": [{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
+      "minecraft:dyed_color": 11546150
+    }
+  }
+}
