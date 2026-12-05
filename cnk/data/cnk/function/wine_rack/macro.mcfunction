@@ -1,5 +1,3 @@
 $execute positioned ~ ~0.5 ~ rotated $(rotation) 0 run summon item_display ^ ^ ^0.51 {Tags:["cnk.wine_rack","cnk.block","smithed.block","smithed.entity","smithed.strict"],transformation:{translation:[0.0f,0.0f,-0.51f],left_rotation:[0.0f,0.0f,0.0f,1.0f],scale:[1.002f,1.002f,1.002f],right_rotation:[0.0f,0.0f,0.0f,1.0f]},item:{id:"minecraft:barrier",count:1,components:{"minecraft:item_name":$(item_name),"minecraft:custom_data":{"$jade:stack":{"id":"cnk:wine_rack"}},"minecraft:item_model":"cnk:wine_rack","minecraft:custom_model_data":{flags:[false,false,false,false],colors:[0,0,0,0]},"minecraft:bundle_contents":[]}},Rotation:[$(rotation),0.0],view_range:4.0f}
-$setblock ~ ~ ~ minecraft:crafter[orientation=$(orientation)]{CustomName:{text:"\u0001",font:"cnk:gui"},lock:{items:"minecraft:barrier",components:{"minecraft:custom_data":{cnk:{lock:true}}}},components:{"minecraft:custom_data":{"cnk":{"wine_rack":true}}}} replace
-
 # set block version
 $execute positioned ~ ~0.5 ~ rotated $(rotation) 0 positioned ^ ^ ^0.51 store result score @n[type=minecraft:item_display,tag=cnk.wine_rack,distance=..0.1] cnk.block_version run compute default integer cnk:block_version
