@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:notice",
+    "title": {
+    "translate": "cnk.dialog.unlock_cookbook.disabled"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate":"cnk.dialog.cookbook.unlocked_disabled"},
+      "width": 300
+    }
+  ],
+  "can_close_with_escape": true,
+  "after_action": "close"
+}

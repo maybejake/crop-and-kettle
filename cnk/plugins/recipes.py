@@ -226,19 +226,23 @@ def generate_loot_table(ctx: Context, recipe: Recipe) -> str:
 
 def generate_texture_files(ctx: Context, recipe: Recipe):
     """Generate texture files for a recipe including item model and item definition"""
-    ctx.assets[f"cnk:{recipe.id}"] = ItemModel({
-        "model": {
-            "type": "minecraft:model",
-            "model": f"cnk:item/{recipe.id}"
-        }
-    })
 
-    ctx.assets[f"cnk:item/{recipe.id}"] = Model({
-        "parent": "minecraft:item/generated",
-        "textures": {
-            "layer0": f"cnk:item/{recipe.id}"
-        }
-    })
+    if not ctx.assets.item_models.get(f"cnk:{recipe.id}"):
+        ctx.assets[f"cnk:{recipe.id}"] = ItemModel({
+            "model": {
+                "type": "minecraft:model",
+                "model": f"cnk:item/{recipe.id}"
+            }
+        })
+
+
+    if not ctx.assets.models.get(f"cnk:item/{recipe.id}"):
+        ctx.assets[f"cnk:item/{recipe.id}"] = Model({
+            "parent": "minecraft:item/generated",
+            "textures": {
+                "layer0": f"cnk:item/{recipe.id}"
+            }
+        })
 
 
 def add_translation(ctx: Context, recipe: Recipe):
@@ -455,8 +459,10 @@ def generate_icon_files(ctx: Context, recipe: Recipe, current_character: int):
 def generate_grant_code(ctx: Context, recipe: Recipe):
     """Generate code for granting a recipe flag to the player"""
     # Generate item advancement
+    item = "minecraft:poisonous_potato"
     custom_data = {"cnk":{"ingredient":{"type":recipe.id}}}
     if recipe.loot_table:
+        item = get_item_id(ctx, recipe.loot_table)
         custom_data = get_custom_data(ctx, recipe.loot_table)
         if custom_data is None:
             return
@@ -470,7 +476,7 @@ def generate_grant_code(ctx: Context, recipe: Recipe):
             "conditions": {
                 "items": [
                 {
-                    "items": "minecraft:poisonous_potato",
+                    "items": item,
                     "predicates": {
                     "minecraft:custom_data": custom_data
                     }
@@ -516,6 +522,15 @@ def generate_grant_code(ctx: Context, recipe: Recipe):
 
 def generate_page_register(ctx: Context, recipe: Recipe):
     """Generate a page register function for a recipe and add it to the correct function tag"""
+    # Append to function tag
+    function_tag = ctx.data.function_tags[f"cnk:cookbook/{recipe.category}"].data
+    function_tag["values"].append(f"cnk:cookbook/pages/{recipe.id}/register")
+    ctx.data[f"cnk:cookbook/{recipe.category}"] = FunctionTag(function_tag)
+
+    if ctx.data.functions.get(f"cnk:cookbook/pages/{recipe.id}/register"):
+        # register function already exists, don't add it
+        return
+
     register_function = [
         "execute store result storage cnk:temp register.page_number int 1 run scoreboard players get $global_cookbook_page cnk.dummy",
         f"data modify storage cnk:temp register.tool set value 'cnk.{recipe.tool}'",
@@ -547,11 +562,6 @@ def generate_page_register(ctx: Context, recipe: Recipe):
     ])
 
     ctx.data[f"cnk:cookbook/pages/{recipe.id}/register"] = Function(register_function)
-
-    # Append to function tag
-    function_tag = ctx.data.function_tags[f"cnk:cookbook/{recipe.category}"].data
-    function_tag["values"].append(f"cnk:cookbook/pages/{recipe.id}/register")
-    ctx.data[f"cnk:cookbook/{recipe.category}"] = FunctionTag(function_tag)
 
 
 def generate_fizz_trade(ctx: Context, recipe: Recipe):
@@ -619,6 +629,12 @@ def get_custom_data(ctx: Context, loot_table: dict) -> dict:
             
     LOGGER.error(f"Unable to get custom data from loot table {loot_table}, grant code will not be generated")
     return None
+
+
+def get_item_id(ctx: Context, loot_table: dict) -> dict:
+    """Get item id from a loot table"""
+    loot_table = ctx.data.loot_tables[loot_table].data
+    return loot_table["pools"][0]["entries"][0]["name"]
         
 
 def get_generic(ingredient: str) -> str:

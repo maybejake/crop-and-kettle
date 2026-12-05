@@ -1,6 +1,8 @@
 #defaults
 data modify storage cnk:temp admin_panel set value { \
     dynamic_command_feedback: false, \
+    enable_cookbook_unlock: true, \
+    automatic_cookbook_unlock: false, \
     apple_cider_disabled: false, \
     blazing_wine_disabled: false, \
     blessing_wine_disabled: false, \
@@ -22,6 +24,10 @@ data modify storage cnk:temp admin_panel set value { \
 
 #dynamic command feedback stuff
 execute if function dcf:is_enabled run data modify storage cnk:temp admin_panel.dynamic_command_feedback set value true
+
+#cookbook unlock stuff
+execute if data storage cnk:admin settings{enable_cookbook_unlock:false} run data modify storage cnk:temp admin_panel.enable_cookbook_unlock set value false
+execute if data storage cnk:admin settings{automatic_cookbook_unlock:true} run data modify storage cnk:temp admin_panel.automatic_cookbook_unlock set value true
 
 #year stuff
 data modify storage cnk:temp admin_panel.days_in_a_year set from storage cnk:admin settings.days_in_a_year
@@ -53,6 +59,8 @@ execute if data storage cnk:admin settings
 #have to pass in as a macro otherwise it tries to resolve it
 data modify storage cnk:temp admin_panel.macros set value " \
     dynamic_command_feedback:$(dynamic_command_feedback), \
+    enable_cookbook_unlock:$(enable_cookbook_unlock), \
+    automatic_cookbook_unlock:$(automatic_cookbook_unlock), \
     days_in_a_year:$(days_in_a_year), \
     apple_cider_disabled:$(apple_cider_disabled), \
     blazing_wine_disabled:$(blazing_wine_disabled), \

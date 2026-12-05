@@ -1,0 +1,38 @@
+{
+    "parent": "cnk:recipe/root",
+    "criteria": {
+        "requirement": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                       "items": "minecraft:player_head",
+                       "predicates": {
+                            "minecraft:custom_data": {"cnk":{"block":{"type":"specialty_cake"}}}
+                       } 
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "cnk:piping_bag/black",
+            "cnk:piping_bag/blue",
+            "cnk:piping_bag/brown",
+            "cnk:piping_bag/cyan",
+            "cnk:piping_bag/gray",
+            "cnk:piping_bag/green",
+            "cnk:piping_bag/light_blue",
+            "cnk:piping_bag/light_gray",
+            "cnk:piping_bag/lime",
+            "cnk:piping_bag/magenta",
+            "cnk:piping_bag/orange",
+            "cnk:piping_bag/pink",
+            "cnk:piping_bag/purple",
+            "cnk:piping_bag/red",
+            "cnk:piping_bag/white",
+            "cnk:piping_bag/yellow"
+        ]
+    }
+}

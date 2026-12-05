@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "cnk:thankful_meal"
+      }
+    },
+    "title": {"translate":"advancement.cnk.cornucopia_feast.name","fallback":"Feast of Plenty"},
+    "description": [{"translate":"advancement.cnk.cornucopia_feast.desc","fallback":"Make a feast more filling by eating it near a cornucopia or picnic basket"},{"text":"\n\n"},{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "cnk:visible/cornucopia",
+  "criteria": {
+    "": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

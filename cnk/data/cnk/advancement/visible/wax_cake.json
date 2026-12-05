@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:honeycomb"
+    },
+    "title": {"translate":"advancement.cnk.wax_cake.name","fallback":"Sweet Preservation"},
+    "description": [{"translate":"advancement.cnk.wax_cake.desc","fallback":"Use honeycomb on a specialty cake, to prevent it from being eaten"},{"text":"\n\n"},{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "cnk:visible/piping_bag",
+  "criteria": {
+    "": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

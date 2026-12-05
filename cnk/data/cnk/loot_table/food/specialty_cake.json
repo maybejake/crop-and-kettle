@@ -12,9 +12,11 @@
               "components": {
                 "minecraft:item_name": {"translate":"item.cnk.specialty_cake","fallback":"Specialty Cake"},
                 "minecraft:item_model": "cnk:specialty_cake",
-                "minecraft:custom_data": {"cnk":{"block":{"type":"specialty_cake"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
+                "minecraft:custom_data": {"cnk":{"block":{"type":"specialty_cake","waxed":false}},"smithed":{"ignore":{"functionality":true,"crafting":true}},"$jade:stack":{"id":"cnk:specialty_cake"}},
+                "minecraft:custom_model_data": {"colors":[],"floats":[0],"flags":[false]},
                 "minecraft:profile": {"texture":"cnk:block/transparent_head"},
-                "tooltip_display": {"hidden_components":["minecraft:profile"]},
+                "minecraft:tooltip_display": {"hidden_components":["minecraft:profile"]},
+                "minecraft:max_stack_size": 1,
                 "minecraft:rarity":"common",
                 "!minecraft:equippable": {}
               }

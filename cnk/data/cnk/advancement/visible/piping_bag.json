@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "cnk:piping_bag",
+        "minecraft:dyed_color": 10970826
+      }
+    },
+    "title": {"translate":"advancement.cnk.piping_bag.name","fallback":"Pipe Dream"},
+    "description": [{"translate":"advancement.cnk.piping_bag.desc","fallback":"Decorate a specialty cake using a piping bag"},{"text":"\n\n"},{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "cnk:visible/specialty_cake",
+  "criteria": {
+    "": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -8,6 +8,8 @@ $dialog show @s { \
     {"text": "\n\n"}, \
     {"translate": "cnk.dialog.admin_panel.days_in_a_year.note"}, \
     {"text": "\n\n"}, \
+    {"translate": "cnk.dialog.admin_panel.cookbook_unlock"}, \
+    {"text": "\n\n"}, \
     {"translate": "cnk.dialog.admin_panel.disable_wine.note"} \
   ]}, \
   "inputs": [ \
@@ -16,6 +18,18 @@ $dialog show @s { \
       "key": "dynamic_command_feedback", \
       "label": {"translate": "cnk.dialog.admin_panel.enable", with:[{"translate": "cnk.dialog.settings.dynamic_command_feedback"}]}, \
       "initial": $(dynamic_command_feedback) \
+    }, \
+    { \
+      "type": "minecraft:boolean", \
+      "key": "enable_cookbook_unlock", \
+      "label": {"translate": "cnk.dialog.admin_panel.enable", with:[{"translate": "cnk.dialog.admin_panel.self_cookbook_unlock"}]}, \
+      "initial": $(enable_cookbook_unlock) \
+    }, \
+    { \
+      "type": "minecraft:boolean", \
+      "key": "automatic_cookbook_unlock", \
+      "label": {"translate": "cnk.dialog.admin_panel.enable", with:[{"translate": "cnk.dialog.admin_panel.automatic_cookbook_unlock"}]}, \
+      "initial": $(automatic_cookbook_unlock) \
     }, \
     { \
       "type": "minecraft:number_range", \

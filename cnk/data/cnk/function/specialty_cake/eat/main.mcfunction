@@ -1,3 +1,5 @@
+execute if entity @s[tag=cnk.specialty_cake.waxed] run return fail
+
 execute as @p[tag=cnk.interact_specialty_cake,distance=..20] unless function cnk:specialty_cake/eat/on_eater run return fail
 
 execute if score @s cnk.bites matches 6.. run return run function cnk:specialty_cake/eat/all_gone
