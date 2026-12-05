@@ -459,8 +459,10 @@ def generate_icon_files(ctx: Context, recipe: Recipe, current_character: int):
 def generate_grant_code(ctx: Context, recipe: Recipe):
     """Generate code for granting a recipe flag to the player"""
     # Generate item advancement
+    item = "minecraft:poisonous_potato"
     custom_data = {"cnk":{"ingredient":{"type":recipe.id}}}
     if recipe.loot_table:
+        item = get_item_id(ctx, recipe.loot_table)
         custom_data = get_custom_data(ctx, recipe.loot_table)
         if custom_data is None:
             return
@@ -474,7 +476,7 @@ def generate_grant_code(ctx: Context, recipe: Recipe):
             "conditions": {
                 "items": [
                 {
-                    "items": "minecraft:poisonous_potato",
+                    "items": item,
                     "predicates": {
                     "minecraft:custom_data": custom_data
                     }
@@ -627,6 +629,12 @@ def get_custom_data(ctx: Context, loot_table: dict) -> dict:
             
     LOGGER.error(f"Unable to get custom data from loot table {loot_table}, grant code will not be generated")
     return None
+
+
+def get_item_id(ctx: Context, loot_table: dict) -> dict:
+    """Get item id from a loot table"""
+    loot_table = ctx.data.loot_tables[loot_table].data
+    return loot_table["pools"][0]["entries"][0]["name"]
         
 
 def get_generic(ingredient: str) -> str:
