@@ -7,7 +7,7 @@
         "minecraft:dyed_color": 10970826
       }
     },
-    "title": {"translate":"advancement.cnk.piping_bag.name","fallback":"Pipe Dream"},
+    "title": {"translate":"advancement.cnk.piping_bag.name","fallback":"Sugarcoating It"},
     "description": [{"translate":"advancement.cnk.piping_bag.desc","fallback":"Decorate a specialty cake using a piping bag"},{"text":"\n\n"},{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
     "show_toast": true,
     "announce_to_chat": true,
