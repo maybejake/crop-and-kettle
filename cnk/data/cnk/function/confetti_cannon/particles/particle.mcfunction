@@ -1,0 +1,9 @@
+execute rotated ~ ~ run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~$(angle) ~ run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~-$(angle) ~ run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~ ~$(angle) run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~ ~-$(angle) run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~$(angle) ~$(angle) run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~-$(angle) ~$(angle) run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~$(angle) ~-$(angle) run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0
+$execute rotated ~-$(angle) ~-$(angle) run particle minecraft:item{item:{id:"minecraft:pink_dye",components:{"minecraft:item_model":"cnk:rainbow"}}} ^ ^ ^ ^ ^ ^1000000 0.000001 0

@@ -1,0 +1,31 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {"translate":"itek.cnk.confetti_cannon", "fallback":"Confetti Cannon"},
+                "minecraft:item_model": "cnk:confetti_cannon",
+                "!minecraft:food": {},
+                "minecraft:consumable": {
+                  "animation":"bow",
+                  "sound":"intentionally_empty",
+                  "has_consume_particles":false,
+                  "consume_seconds": 2
+                },
+                "minecraft:custom_data": {"cnk":{"confetti_cannon":true}}
+              }
+            },
+            "cnk:tooltip"
+          ]
+        }
+      ]
+    }
+  ]
+}

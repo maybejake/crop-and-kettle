@@ -93,6 +93,8 @@ scoreboard objectives add cnk.food food
 
 scoreboard objectives add cnk.bites dummy
 
+scoreboard objectives add cnk.confetti_cannon_timer dummy
+
 # statistics
 scoreboard objectives add cnk.statistic.food_cooked dummy
 scoreboard objectives add cnk.statistic.food_mixed dummy

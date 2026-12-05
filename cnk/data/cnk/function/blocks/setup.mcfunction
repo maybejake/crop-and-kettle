@@ -1,3 +1,5 @@
+stopsound @a[distance=..20] * minecraft:block.stone.place
+
 execute align xyz positioned ~0.5 ~ ~0.5 if entity @e[type=minecraft:item_display,tag=smithed.block,distance=..0.5,limit=1] run return run function cnk:blocks/fail with block ~ ~ ~
 
 function cnk:blocks/rotation

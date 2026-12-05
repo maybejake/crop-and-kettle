@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:gunpowder",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {"translate":"itek.cnk.confetti_cannon", "fallback":"Confetti Cannon"},
+      "minecraft:item_model": "cnk:confetti_cannon",
+      "!minecraft:food": {},
+      "minecraft:consumable": {
+        "animation":"bow",
+        "sound":"intentionally_empty",
+        "has_consume_particles":false,
+        "consume_seconds": 2
+      },
+      "minecraft:custom_data": {"cnk":{"confetti_cannon":true}},
+      "minecraft:lore": [{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}]
+    }
+  }
+}

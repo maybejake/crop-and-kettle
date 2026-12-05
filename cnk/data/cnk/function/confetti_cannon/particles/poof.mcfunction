@@ -1,0 +1,9 @@
+execute rotated ~ ~ run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~5 ~ run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~-5 ~ run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~ ~5 run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~ ~-5 run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~5 ~5 run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~-5 ~5 run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~5 ~-5 run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0
+execute rotated ~-5 ~-5 run particle minecraft:poof ^ ^ ^ ^ ^ ^1000000 0.0000005 0

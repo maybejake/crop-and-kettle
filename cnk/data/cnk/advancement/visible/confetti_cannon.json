@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poisonous_potato",
+      "components": {
+        "minecraft:item_model": "cnk:confetti_cannon"
+      }
+    },
+    "title": {"translate":"advancement.cnk.confetti_cannon.name","fallback":"Party Starter"},
+    "description": [{"translate":"advancement.cnk.confetti_cannon.desc","fallback":"Fire off a confetti cannon"},{"text":"\n\n"},{"translate":"cnk.tooltip","font":"cnk:tooltip","color":"white","italic":false}],
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "cnk:visible/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:poisonous_potato",
+          "predicates": {
+            "minecraft:custom_data": {"cnk":{"confetti_cannon":true}}
+          }
+        }
+      }
+    }
+  }
+}

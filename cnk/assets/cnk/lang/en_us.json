@@ -157,6 +157,7 @@
   "item.cnk.party_hat.special": "Experimental Party Hat",
   "item.cnk.piping_bag": "Piping Bag",
   "item.cnk.specialty_cake.waxed": "Waxed Specialty Cake",
+  "item.cnk.confetti_cannon": "Confetti Cannon",
   
   "container.cnk.picnic_basket.itemCount": "%s x%s",
   "container.cnk.picnic_basket.more": "and %s more...",
@@ -438,6 +439,10 @@
   "advancement.cnk.wax_cake.desc":"Use honeycomb on a specialty cake, to prevent it from being eaten",
   "advancement.cnk.cornucopia_feast.name":"Feast of Plenty",
   "advancement.cnk.cornucopia_feast.desc":"Make a feast more filling by eating it near a cornucopia or picnic basket",
+  "advancement.cnk.confetti_cannon.name":"Party Starter",
+  "advancement.cnk.confetti_cannon.desc":"Fire off a confetti cannon",
+  "advancement.cnk.party_hat_special.name":"Part of the Club",
+  "advancement.cnk.party_hat_special.desc":"Find a familiar party hat in an igloo chest",
   
   "death.attack.cnk.booze_cork": "%1$s got corked",
   "death.attack.cnk.scarecrow_spin": "%1$s got harvested",

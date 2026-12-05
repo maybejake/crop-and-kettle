@@ -387,6 +387,10 @@
     },
     {
       "type": "unjank:loot",
+      "loot": "cnk:other/confetti_cannon"
+    },
+    {
+      "type": "unjank:loot",
       "loot": "cnk:other/piping_bag/white"
     },
     {
