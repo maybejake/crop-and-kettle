@@ -211,10 +211,6 @@
     },
     {
       "type": "unjank:loot",
-      "loot": "cnk:food/prospecting_wine"
-    },
-    {
-      "type": "unjank:loot",
       "loot": "cnk:food/psys_explosive_apple_pie"
     },
     {
