@@ -7,3 +7,5 @@ execute if data storage cnk:temp block.data.components."minecraft:custom_model_d
 execute if data storage cnk:temp block.data.components."minecraft:custom_data".cnk.block{waxed:true} run data modify storage cnk:temp block.data.tags append value "cnk.specialty_cake.waxed"
 
 function cnk:specialty_cake/macro with storage cnk:temp block.data
+
+setblock ~ ~ ~ minecraft:cake
