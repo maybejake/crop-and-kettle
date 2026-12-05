@@ -8,6 +8,7 @@ execute unless score $used_item cnk.dummy matches 1.. run return fail
 
 # Start the Iris raycast. We're only searching for crafters, so no blacklist needed
 data remove storage cnk.iris:settings Callback
+data remove storage cnk.iris:settings Blacklist
 data merge storage cnk.iris:settings {TargetEntities:false,MaxRecursionDepth:16,Whitelist:"minecraft:crafter"}
 execute store result score $max_distance cnk.dummy run attribute @s minecraft:block_interaction_range get 1000000
 execute at @s anchored eyes positioned ^ ^ ^ store result score $distance cnk.dummy run function cnk.iris:get_target
