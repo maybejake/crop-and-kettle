@@ -1,6 +1,8 @@
 execute if score @s cnk.bites matches 7.. run return run function cnk:specialty_cake/delayed_update/kill
 
-execute unless block ~ ~ ~ minecraft:cake run return run function cnk:specialty_cake/break/break
+execute if data entity @s data.cnk.specialty_cake.candle run function cnk:specialty_cake/delayed_update/drop_candle with entity @s data.cnk.specialty_cake
+
+execute unless block ~ ~ ~ #cnk:cake run return run function cnk:specialty_cake/break/break
 
 # update model
 tag @s remove cnk.specialty_cake.update

@@ -1,0 +1,17 @@
+execute if items entity @s weapon.mainhand minecraft:candle run return run setblock ~ ~ ~ minecraft:candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:black_candle run return run setblock ~ ~ ~ minecraft:black_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:blue_candle run return run setblock ~ ~ ~ minecraft:blue_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:brown_candle run return run setblock ~ ~ ~ minecraft:brown_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:cyan_candle run return run setblock ~ ~ ~ minecraft:cyan_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:gray_candle run return run setblock ~ ~ ~ minecraft:gray_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:green_candle run return run setblock ~ ~ ~ minecraft:green_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:light_blue_candle run return run setblock ~ ~ ~ minecraft:light_blue_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:light_gray_candle run return run setblock ~ ~ ~ minecraft:light_gray_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:lime_candle run return run setblock ~ ~ ~ minecraft:lime_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:magenta_candle run return run setblock ~ ~ ~ minecraft:magenta_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:orange_candle run return run setblock ~ ~ ~ minecraft:orange_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:pink_candle run return run setblock ~ ~ ~ minecraft:pink_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:purple_candle run return run setblock ~ ~ ~ minecraft:purple_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:red_candle run return run setblock ~ ~ ~ minecraft:red_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:white_candle run return run setblock ~ ~ ~ minecraft:white_candle_cake replace
+execute if items entity @s weapon.mainhand minecraft:yellow_candle run return run setblock ~ ~ ~ minecraft:yellow_candle_cake replace
