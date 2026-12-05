@@ -67,7 +67,10 @@
   "book.cnk.front_page": "\ua079\ub073\ua078\ub074\ub076\ub078\n\n\n           \ub013%1$s%2$s%3$s%4$s%5$s%6$s%7$s\n\n\n\n\n      \ua075\n%11$s\n\n\n%10$s\n\n\n\n%9$s\n\n%8$s\n\n",
   
   "book.cnk.kebab_sword": "\ua077\ub073\ua076\ub074\ub076\ua032\ub075\n\ua000 \n%1$s\n\ub013%4$s%5$s%6$s%7$s%8$s%9$s%10$s\n\n\n\ua029        \n\n\ua031\ub042\ua030   \n\ub067%12$s\n%2$s\ub041%3$s\n\n\n\n\n\n%11$s\n\ub068%13$s\n%14$s\n\n",
-  "book.cnk.specialty_cake": "\ua077\ub073\ua076\ub074\ub076\ua032\ub075\n\ua000 \n%1$s\n\ub013%7$s%8$s%9$s%10$s%11$s%12$s%13$s\n\n\n\ua083\n\n\n\ub067%15$s\n\n\n\n\n\n%2$s\ub002\ub082\ub003 %6$s \n%3$s\ub001%5$s\n\ub083%4$s\ub084\ub068%16$s\n%17$s\n\n",
+  "book.cnk.specialty_cake": "\ua077\ub073\ua076\ub074\ub076\ua032\ub075\n\ua000 \n%1$s\n\ub013%7$s%8$s%9$s%10$s%11$s%12$s%13$s\n\n\n\ua083\n\n\n\ub067%15$s\n\n\n\n\n\n%2$s\ub002\ub082\ub003 %6$s \n%3$s\ub083%4$s\ub083%5$s\n\ub068%16$s\n%17$s\n\n",
+  "book.cnk.piping_bag.locked": "\ua077\ub073\ua076\ub074\ub076\ua032\ub075\n\n\n\ub013%1$s%2$s%3$s%4$s%5$s%6$s%7$s\n\n\n\n\n\n\ub067%9$s\n\n\n\ua084\ub084\n\n\n\n%8$s\n\ub068%10$s\n%11$s\n\n",
+  "book.cnk.piping_bag.unlocked": "\ua077\ub073\ua076\ub074\ub076\ua032\ub075\n\ua000 \n%1$s\n\ub013%11$s%12$s%13$s%14$s%15$s%16$s%17$s\n\ua085  \n\n\n\n\n%2$s%3$s%4$s\n\n%5$s%6$s%7$s\n\n%8$s%9$s%10$s\n\n\n\n\ub068%18$s\n%19$s\n\n",
+
 
   "book.cnk.back_page": "\ua077\ub073\ua076\ub074\ub076\ua032\ub075\n\n\n\ub013%1$s%2$s%3$s%4$s%5$s%6$s%7$s\n\n\n\n\n\n\n\ua034\n\n\n\n\n\n\n\n%8$s\n\n",
   
@@ -180,6 +183,8 @@
   "book.item.minecraft.yellow_dye": "\uc223",
   "book.item.minecraft.paper": "\uc224",
   "book.item.cnk.fortune_cookie": "\uc225",
+  "book.item.minecraft.bundle": "\uc226",
+  "book.item.minecraft.milk_bucket": "\uc227",
 
   "book.item.cnk.unknown": "\uc999",
   "book.item.cnk.blank": "\uc808",

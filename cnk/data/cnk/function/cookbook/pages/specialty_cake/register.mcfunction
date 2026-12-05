@@ -16,3 +16,6 @@ data modify storage cnk:temp register.dialog_function set value "cnk:cookbook/pa
 data modify storage cnk:temp register.source set value {key: "cnk.source", font: "cnk.book:base"}
 
 function cnk:cookbook/pages/register
+
+# ensure piping bag is next page
+function cnk:cookbook/pages/piping_bag/register
