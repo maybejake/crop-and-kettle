@@ -1,6 +1,10 @@
 # dcf stuff
 $function dcf:toggle {enabled:$(dynamic_command_feedback)b}
 
+# cookbook unlock stuff
+$data modify storage cnk:admin settings.enable_cookbook_unlock set value $(enable_cookbook_unlock)b
+$data modify storage cnk:admin settings.automatic_cookbook_unlock set value $(automatic_cookbook_unlock)b
+
 # year stuff
 $data modify storage cnk:admin settings.days_in_a_year set value $(days_in_a_year)
 
