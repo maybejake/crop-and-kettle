@@ -35,7 +35,7 @@ The answer will always be "if I have time". However, Crop & Kettle is made using
 ### How do I make an addon/add compatibility to my datapack?
 Glad you asked! Checkout the [wiki](https://github.com/maybejake/crop-and-kettle/wiki/Addons), it has a guide on how to do add recipes and cookbook pages, as well as an example addon!
 ### Why can't I see the items in the creative menu or in REI/JEI/NEI?
-This is a datapack with re-packaged mod versions for convenience of installation. It is currently not possible for custom items added by datapacks to be added to the creative menu or detected by any REI-like mod.
+This is a datapack with re-packaged mod versions for convenience of installation, datapacks cannot currently add item to the creative menu without the help of mods. You can install [unjank](https://modrinth.com/mod/unjank), which will display Crop & Kettle items in the creative menu when installed!
 ### Does this datapack work with GeyserMC?
 Sort of? The cookbook makes use of a feature exclusive to java edition called dialogs, meaning the cookbook will not work for bedrock users. I don't personally play bedrock or use geyser, so consider bedrock generally unsupported.
 ### Where is the Bedrock resource pack?
