@@ -14,7 +14,6 @@
       "!minecraft:food": {},
       "minecraft:consumable": {
         "animation":"bow",
-        "sound":"intentionally_empty",
         "has_consume_particles":false,
         "consume_seconds": 2
       },

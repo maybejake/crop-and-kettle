@@ -12,7 +12,7 @@
               "components": {
                 "minecraft:item_name": {"translate":"item.cnk.mystery_meat","fallback":"Mystery Meat"},
                 "minecraft:item_model": "cnk:mystery_meat",
-                "minecraft:consumable": {"consume_seconds":0.05, "animation": "none", "sound": "intentionally_empty", "has_consume_particles": false},
+                "minecraft:consumable": {"consume_seconds":0.05, "animation": "none", "has_consume_particles": false},
                 "!minecraft:food": {},
                 "minecraft:use_cooldown": {"seconds":30, "cooldown_group": "cnk:speak"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"mystery_meat"},"infinite":true},"smithed":{"ignore":{"functionality":true,"crafting":true}}},

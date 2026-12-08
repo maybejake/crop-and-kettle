@@ -1,5 +1,5 @@
 # Used a Sprite on the wine rack, we can skip the face check and apply it
-execute if score $used_item cnk.dummy matches 3 run function cnk:wine_rack/interact/sprite/use
+execute if score $used_item cnk.dummy matches 3 run return run function cnk:wine_rack/interact/sprite/use
 
 # If it wasn't a sprite, it could be a bottle or an empty hand.
 # Skip if this is not the face that was interacted with, otherwise get the slot from Iris's output

@@ -595,7 +595,10 @@ def order_recipes(ctx: Context):
 
         item_source = ctx.data[ItemSource][f"cnk:food/{category}"].data
 
-        item_source["items"] = sorted(item_source["items"], key=lambda x: x["loot"])
+        def get_key(element):
+            return element if isinstance(element, str) else element["loot"]
+
+        item_source["items"] = sorted(item_source["items"], key=lambda x: get_key(x))
         ctx.data[f"cnk:food/{category}"] = ItemSource(item_source)
 
 

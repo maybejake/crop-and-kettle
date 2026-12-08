@@ -259,15 +259,7 @@
     },
     {
       "type": "unjank:loot",
-      "loot": "cnk:other/music_disc_froggy"
-    },
-    {
-      "type": "unjank:loot",
       "loot": "cnk:other/music_disc_dinner"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "cnk:other/music_disc_greetings"
     },
     {
       "type": "unjank:loot",
@@ -287,7 +279,19 @@
     },
     {
       "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_greetings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_froggy"
+    },
+    {
+      "type": "unjank:loot",
       "loot": "cnk:zzz_secret/tortilla_sombrero"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/straw_hat"
     },
     {
       "type": "unjank:loot",

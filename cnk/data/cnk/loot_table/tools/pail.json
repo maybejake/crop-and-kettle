@@ -17,7 +17,7 @@
                 "tooltip_display": {"hidden_components":["minecraft:profile"]},
                 "minecraft:rarity":"common",
                 "!minecraft:equippable": {},
-                "minecraft:consumable":{"consume_seconds":2147483648,"animation":"none","sound":"intentionally_empty","has_consume_particles":false}
+                "minecraft:consumable":{"consume_seconds":2147483648,"animation":"none","has_consume_particles":false}
               }
             },
             "cnk:tooltip"

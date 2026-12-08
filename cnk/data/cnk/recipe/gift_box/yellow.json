@@ -24,7 +24,7 @@
       "!minecraft:attribute_modifiers": {},
       "!minecraft:repairable": {},
       "!minecraft:enchantable": {},
-      "minecraft:consumable":{"consume_seconds":2147483648,"animation":"none","sound":"intentionally_empty","has_consume_particles":false},
+      "minecraft:consumable":{"consume_seconds":2147483648,"animation":"none","has_consume_particles":false},
       "minecraft:custom_model_data": {"colors":[16701501]},
       "minecraft:tooltip_display": {
         "hidden_components": [

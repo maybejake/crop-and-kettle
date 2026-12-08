@@ -165,26 +165,7 @@
       "type": "unjank:loot",
       "loot": "cnk:food/gingerbread/scarf"
     },
-    {
-      "type": "unjank:loot",
-      "loot": "cnk:food/marshmallow/normal"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "cnk:food/marshmallow/browned"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "cnk:food/marshmallow/toasted"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "cnk:food/marshmallow/burnt"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "cnk:food/marshmallow/volcanic"
-    },
+    "cnk:food/marshmallows",
     {
       "type": "unjank:loot",
       "loot": "cnk:food/averys_freezer_burnt_sundae"

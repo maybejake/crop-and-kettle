@@ -1,14 +1,14 @@
 data_pack:
   load: .
-  min_format: [121,0]
-  max_format: [121,0]
-  pack_format: 121
+  min_format: [129,0]
+  max_format: [129,0]
+  pack_format: 129
 
 resource_pack:
   load: .
-  min_format: [97,1]
-  max_format: [97,1]
-  pack_format: 97
+  min_format: [104,0]
+  max_format: [104,0]
+  pack_format: 104
 
 require:
   - cnk.plugins.unjank

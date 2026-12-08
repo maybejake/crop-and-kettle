@@ -1,4 +1,4 @@
-minecraft: "26.3"
+minecraft: "26.4"
 require:
   - beet.contrib.model_merging
   
@@ -6,5 +6,5 @@ pipeline:
   - extend: cnk
   - cnk.plugins.release
 
-version: 1.4.0
+version: 1.4.1
 name: CropAndKettle

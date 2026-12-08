@@ -1,0 +1,25 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/marshmallow/normal"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/marshmallow/browned"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/marshmallow/toasted"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/marshmallow/burnt"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/marshmallow/volcanic"
+    }
+  ]
+}
