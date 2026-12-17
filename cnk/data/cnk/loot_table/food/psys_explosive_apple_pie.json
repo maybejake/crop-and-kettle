@@ -16,7 +16,7 @@
                   "nutrition": 9,
                   "saturation": 6.3
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"psys_explosive_apple_pie"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:rarity": "rare"
               }

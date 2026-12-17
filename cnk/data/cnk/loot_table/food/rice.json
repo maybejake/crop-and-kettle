@@ -16,7 +16,7 @@
                   "nutrition": 1,
                   "saturation": 0
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"rice"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:compostable": {"layers": "minecraft:compostable/medium"},
                 "minecraft:villager_food": {"nutrition": 1}

@@ -16,7 +16,7 @@
                   "nutrition": 6,
                   "saturation": 4.2
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"floofys_pink_parfait"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:rarity": "rare"
               }

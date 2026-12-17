@@ -16,7 +16,7 @@
                   "nutrition": 9,
                   "saturation": 2.7
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"frozen_delight"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}}
               }
             },

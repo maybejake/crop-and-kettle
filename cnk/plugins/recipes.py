@@ -22,6 +22,7 @@ from pydantic import BaseModel, Field
 
 from .blocks import blocks
 from .unjank import ItemSource
+from .unjank import Recipe as UnjankRecipe
 
 LOGGER = logging.getLogger(__name__)
 
@@ -137,8 +138,59 @@ def generate_recipes(ctx: Context):
         if recipe.edible:
             generate_item_source(ctx, recipe)
 
+    # JEI recipes need to generate after everything else
+    for resource_location in ctx.data[RecipeDefinition]:
+        recipe = ctx.data[RecipeDefinition][resource_location].data
+        generate_jei_recipe(ctx, recipe)
+
     # Order cookbook section tags and item sources alphabetically
     order_recipes(ctx)
+
+
+def generate_jei_recipe(ctx: Context, recipe: Recipe):
+    """Add a recipe to JEI/REI"""
+    jei_recipe = {
+        "category": f"cnk:{recipe.tool}",
+        "slots": {
+            "result": {
+                "source": {
+                    "type": "unjank:loot",
+                    "loot": recipe.loot_table
+                }
+            }
+        }
+    }
+
+    for index, ingredient in enumerate(recipe.ingredients):
+        if ingredient.startswith("minecraft:"):
+            if ingredient == "minecraft:water":
+                ingredient = "minecraft:water_bucket"
+
+            jei_recipe["slots"][f"container.{index}"] = {
+                "source": {
+                    "type": "unjank:item",
+                    "item": {
+                        "id": ingredient
+                    }
+                }
+            }
+        elif ingredient.startswith("cnk:"):
+            if ingredient.startswith("cnk:any_"):
+                loot_table = ingredient.replace("cnk:", "cnk:technical/generics/")
+            else:
+                loot_table = ingredient.replace("cnk:", "cnk:food/")
+
+            if ctx.data.loot_tables.get(loot_table) is not None:
+                jei_recipe["slots"][f"container.{index}"] = {
+                    "source": {
+                        "type": "unjank:loot",
+                        "loot": loot_table
+                    }
+                }
+            else:
+                LOGGER.warning(f"Unable to find ingredient loot table: {loot_table} for recipe {recipe.id}")
+
+    ctx.data[f"cnk:{recipe.id}"] = UnjankRecipe(jei_recipe)
 
 
 def generate_item_source(ctx: Context, recipe: Recipe):
@@ -158,7 +210,7 @@ def generate_loot_table(ctx: Context, recipe: Recipe) -> str:
         cnk_data["placeable"] = {"model":f"cnk:placeable/{recipe.id}"}
 
     # Handle consume time (default is 1.6)
-    consumable = {}
+    consumable = {"sound": "minecraft:entity.generic.eat"}
     if recipe.category == "feasts":
         consumable["consume_seconds"] = 2.4
     elif recipe.category == "hearty":

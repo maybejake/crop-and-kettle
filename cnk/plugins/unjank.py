@@ -22,7 +22,21 @@ class ItemSourceTag(TagFile):
 
     scope: ClassVar[NamespaceFileScope] = ("tags", "unjank", "item_source")
 
+class Recipe(JsonFile):
+    """Class representing an unjank recipe"""
+
+    scope: ClassVar[NamespaceFileScope] = ("unjank", "recipe")
+    extension: ClassVar[str] = ".json"
+
+class RecipeCategory(JsonFile):
+    """Class representing an unjank recipe category"""
+
+    scope: ClassVar[NamespaceFileScope] = ("unjank", "recipe_category")
+    extension: ClassVar[str] = ".json"
+
 def beet_default(ctx: Context):
     ctx.data.extend_namespace.append(ItemSource)
     ctx.data.extend_namespace.append(CreativeTab)
     ctx.data.extend_namespace.append(ItemSourceTag)
+    ctx.data.extend_namespace.append(Recipe)
+    ctx.data.extend_namespace.append(RecipeCategory)

@@ -17,6 +17,7 @@
                   "saturation": 8.8
                 },
                 "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat",
                   "on_consume_effects": [
                     {"type": "minecraft:apply_effects", "effects": [
                       {"id": "minecraft:speed", "amplifier": 0, "duration": 1000, "show_particles": false},

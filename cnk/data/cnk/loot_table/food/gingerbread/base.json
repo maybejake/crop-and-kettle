@@ -15,7 +15,7 @@
                   "nutrition": 8,
                   "saturation": 4
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"gingerbread"},"placeable":{"model":"cnk:placeable/gingerbread_house"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}}
               }
             },

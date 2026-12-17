@@ -19,7 +19,7 @@
                   "nutrition": 11,
                   "saturation": 16.5
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:tooltip_style": "cnk:cnk"
               }
             },

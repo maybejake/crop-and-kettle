@@ -16,7 +16,7 @@
                   "nutrition": 10,
                   "saturation": 12.0
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"jakes_uplifting_lunch"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:rarity": "rare"
               }

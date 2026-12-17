@@ -1,0 +1,57 @@
+{
+  "menu_type": "minecraft:hopper",
+  "title": {"translate": "item.cnk.cooking_pot"},
+  "icon": "cnk:tools/cooking_pot",
+  "workstations": [
+    "cnk:tools/cooking_pot",
+    "cnk:tools/stove",
+    "cnk:tools/witch_cauldron",
+    "cnk:tools/fizz_oven"
+  ],
+  "background": {
+    "texture": "cnk:textures/gui/unjank/cooking_pot.png",
+    "u": 19,
+    "v": 6,
+    "width": 158,
+    "height": 33,
+    "texture_width": 256,
+    "texture_height": 256
+  },
+  "slots": {
+    "container.0": {
+      "role": "input",
+      "x": 25,
+      "y": 14,
+      "slot": 0
+    },
+    "container.1": {
+      "role": "input",
+      "x": 43,
+      "y": 14,
+      "slot": 1
+    },
+    "container.2": {
+      "role": "input",
+      "x": 61,
+      "y": 14,
+      "slot": 2
+    },
+    "container.3": {
+      "role": "input",
+      "x": 79,
+      "y": 14,
+      "slot": 3
+    },
+    "container.4": {
+      "role": "input",
+      "x": 97,
+      "y": 14,
+      "slot": 4
+    },
+    "result": {
+      "role": "output",
+      "x": 141,
+      "y": 14
+    }
+  }
+}

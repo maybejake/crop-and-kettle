@@ -16,7 +16,7 @@
                   "nutrition": 7,
                   "saturation": 7.2
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"fondant_potatoes"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}}
               }
             },
