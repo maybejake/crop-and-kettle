@@ -17,7 +17,7 @@
                   "saturation": 2.4,
                   "can_always_eat": true
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"fortune_cookie"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:max_stack_size": 1
               }

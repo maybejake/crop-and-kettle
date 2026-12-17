@@ -16,7 +16,7 @@
                   "nutrition": 10,
                   "saturation": 13
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"crs_fireball_pasta"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}}
               }
             },

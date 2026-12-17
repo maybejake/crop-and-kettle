@@ -1,0 +1,30 @@
+{
+  "menu_type": "minecraft:furnace",
+  "title": {"translate": "item.cnk.cutting_board"},
+  "icon": "cnk:tools/cutting_board",
+  "workstations": [
+    "cnk:tools/cutting_board"
+  ],
+  "background": {
+    "texture": "minecraft:textures/gui/container/hopper.png",
+    "u": 38,
+    "v": 14,
+    "width": 134,
+    "height": 28,
+    "texture_width": 256,
+    "texture_height": 256
+  },
+  "slots": {
+    "container.0": {
+      "role": "input",
+      "x": 6,
+      "y": 6,
+      "slot": 0
+    },
+    "result": {
+      "role": "output",
+      "x": 116,
+      "y": 6
+    }
+  }
+}

@@ -16,7 +16,7 @@
                   "nutrition": 15,
                   "saturation": 12
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"averys_freezer_burnt_sundae"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:rarity": "rare"
               }

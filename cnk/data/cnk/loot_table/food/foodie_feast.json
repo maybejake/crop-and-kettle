@@ -16,7 +16,7 @@
                   "nutrition": 20,
                   "saturation": 20
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"foodie_feast","feasts":true}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:rarity": "rare"
               }

@@ -1,0 +1,48 @@
+{
+  "menu_type": "minecraft:hopper",
+  "title": {"translate": "item.cnk.mixing_bowl"},
+  "icon": "cnk:tools/mixing_bowl",
+  "workstations": [
+    "cnk:tools/mixing_bowl"
+  ],
+  "background": {
+    "texture": "minecraft:textures/gui/container/hopper.png",
+    "u": 38,
+    "v": 14,
+    "width": 134,
+    "height": 28,
+    "texture_width": 256,
+    "texture_height": 256
+  },
+  "slots": {
+    "container.0": {
+      "role": "input",
+      "x": 6,
+      "y": 6,
+      "slot": 0
+    },
+    "container.1": {
+      "role": "input",
+      "x": 24,
+      "y": 6,
+      "slot": 0
+    },
+    "container.2": {
+      "role": "input",
+      "x": 42,
+      "y": 6,
+      "slot": 0
+    },
+    "container.3": {
+      "role": "input",
+      "x": 60,
+      "y": 6,
+      "slot": 0
+    },
+    "result": {
+      "role": "output",
+      "x": 116,
+      "y": 6
+    }
+  }
+}

@@ -12,4 +12,4 @@ function cnk:cooking_pot/variants/main
 
 function cnk:cooking_pot/macro with storage cnk:temp
 
-setblock ~ ~ ~ minecraft:hopper[facing=down,enabled=false]{CustomName:{translate:gui.cnk.cooking_pot,font:"cnk:gui",color:"white"},TransferCooldown:1000} replace
+setblock ~ ~ ~ minecraft:hopper[facing=down,enabled=false]{CustomName:{translate:gui.cnk.cooking_pot,font:"cnk:gui",color:"white"},TransferCooldown:1000,components:{"minecraft:custom_data":{"unjank":{"container_id":"cnk:cooking_pot"}}}} replace

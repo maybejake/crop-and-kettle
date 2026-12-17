@@ -16,7 +16,7 @@
                   "nutrition": 8,
                   "saturation": 10.4
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"beef_wellington"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}}
               }
             },

@@ -16,7 +16,7 @@
                   "nutrition": 6,
                   "saturation": 1.6
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:damage_resistant": {
                   "types": "#minecraft:is_fire"
                 },

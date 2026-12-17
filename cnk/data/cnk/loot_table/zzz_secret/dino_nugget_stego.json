@@ -13,7 +13,7 @@
                 "minecraft:item_name": {"translate":"item.cnk.dino_nugget","fallback":"Dinosaur Nugget"},
                 "minecraft:item_model": "cnk:dino_nugget_stego",
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"dino_nugget"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:food": {
                   "nutrition": 6,
                   "saturation": 7.2

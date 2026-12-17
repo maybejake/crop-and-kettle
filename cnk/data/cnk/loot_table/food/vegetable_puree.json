@@ -16,7 +16,7 @@
                   "nutrition": 5,
                   "saturation": 3.6
                 },
-                "minecraft:consumable": {},
+                "minecraft:consumable": {"sound": "minecraft:entity.generic.eat"},
                 "minecraft:custom_data": {"cnk":{"ingredient":{"type":"vegetable_puree"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}}
               }
             },
