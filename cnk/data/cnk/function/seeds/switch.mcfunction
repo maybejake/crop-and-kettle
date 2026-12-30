@@ -6,3 +6,4 @@ execute if items entity @s cnk:use/seed *[minecraft:custom_data~{cnk:{ingredient
 execute if items entity @s cnk:use/seed *[minecraft:custom_data~{cnk:{ingredient:{type:"grape_seeds"}}}] run return run function cnk:seeds/grape/place
 execute if items entity @s cnk:use/seed *[minecraft:custom_data~{cnk:{ingredient:{type:"chili_pepper_seeds"}}}] run return run function cnk:seeds/chili_pepper/place
 return run function #cnk:addons/place_seed
+return fail
