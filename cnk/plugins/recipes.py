@@ -311,8 +311,10 @@ def add_translation(ctx: Context, recipe: Recipe):
 
 def add_all_recipes_check(ctx: Context, recipe: Recipe):
     """Adds a check for the recipe to the all recipes advancement"""
+    item = "minecraft:poisonous_potato"
     custom_data = {"cnk":{"ingredient":{"type":recipe.id}}}
     if recipe.loot_table:
+        item = get_item_id(ctx, recipe.loot_table)
         custom_data = get_custom_data(ctx, recipe.loot_table)
         if custom_data is None:
             return
@@ -323,7 +325,7 @@ def add_all_recipes_check(ctx: Context, recipe: Recipe):
         "conditions": {
             "items": [
             {
-                "items": "minecraft:poisonous_potato",
+                "items": item,
                 "predicates": {
                 "minecraft:custom_data": custom_data
                 }
