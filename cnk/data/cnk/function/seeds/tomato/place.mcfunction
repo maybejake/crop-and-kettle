@@ -13,3 +13,6 @@ execute align xyz run summon item_display ~0.5 ~ ~0.5 {item_display:"ground",Tag
 
 # setup data
 execute align xyz positioned ~0.5 ~ ~0.5 as @n[type=minecraft:item_display,tag=cnk.tomato_crop,distance=..0.1] run function cnk:seeds/tomato/setup
+
+# success
+return 1

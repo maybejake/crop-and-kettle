@@ -1,7 +1,7 @@
 advancement grant @s only minecraft:husbandry/plant_seed
 
-# seed switch
-function cnk:seeds/switch
+# seed switch (runs some checks, so check for failure)
+execute unless function cnk:seeds/switch run return fail
 
 # remove seed
 item modify entity @s[gamemode=!creative] cnk:use/seed {"type":"minecraft:set_count","count":-1,"add":true}
