@@ -10,12 +10,12 @@
   ],
   "background": {
     "texture": "cnk:textures/gui/unjank/cooking_pot.png",
-    "u": 19,
-    "v": 6,
+    "u": 0,
+    "v": 0,
     "width": 158,
     "height": 33,
-    "texture_width": 256,
-    "texture_height": 256
+    "texture_width": 158,
+    "texture_height": 33
   },
   "slots": {
     "container.0": {

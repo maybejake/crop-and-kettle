@@ -1,0 +1,41 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/wooden_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/stone_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/copper_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/iron_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/golden_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/diamond_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:tools/netherite_knife"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:zzz_secret/ritual_dagger"
+    },
+    {
+      "type": "unjank:group",
+      "items": "#cnk:addons/knives"
+    }
+  ]
+}

@@ -161,6 +161,11 @@ def generate_jei_recipe(ctx: Context, recipe: Recipe):
         }
     }
 
+    if recipe.tool == "cutting_board":
+        jei_recipe["slots"]["knife"] = {
+            "source": "cnk:tools/knives"
+        }
+
     for index, ingredient in enumerate(recipe.ingredients):
         if ingredient.startswith("minecraft:"):
             if ingredient == "minecraft:water":
