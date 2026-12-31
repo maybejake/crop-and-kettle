@@ -1,0 +1,19 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/milk_bottle"
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:milk_bucket"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/milk_pail"
+    }
+  ]
+}

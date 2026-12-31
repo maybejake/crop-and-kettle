@@ -1,0 +1,171 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_11"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_13"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_5"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_blocks"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_bounce"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_cat"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_chirp"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_creator"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_creator_music_box"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_far"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_flurry"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_lava_chicken"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_mall"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_mellohi"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_otherside"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_pigstep"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_precipice"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_relic"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_stal"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_strad"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_tears"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_wait"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:music_disc_ward"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_dinner"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_froggy"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_greetings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_meal"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/music_disc_saute"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:zzz_secret/music_disc_scarecrow"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:zzz_secret/music_disc_trick"
+    }
+  ]
+}

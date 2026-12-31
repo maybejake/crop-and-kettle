@@ -1,0 +1,7 @@
+{
+  "type": "unjank:group",
+  "items": [
+    "cnk:generics/cod_fillets",
+    "cnk:generics/salmon_fillets"
+  ]
+}

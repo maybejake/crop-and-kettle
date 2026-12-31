@@ -167,10 +167,15 @@ def generate_jei_recipe(ctx: Context, recipe: Recipe):
         }
 
     for index, ingredient in enumerate(recipe.ingredients):
-        if ingredient.startswith("minecraft:"):
-            if ingredient == "minecraft:water":
-                ingredient = "minecraft:water_bucket"
+        if ingredient in GENERIC_INGREDIENTS:
+            generic_source = f"cnk:generics/{ingredient.split(":")[-1]}"
+            if ctx.data[ItemSource].get(generic_source) is not None:
+                jei_recipe["slots"][f"container.{index}"] = {"source": generic_source}
+            else:
+                LOGGER.warning(f"Unable to find generic item source: {generic_source} for recipe {recipe.id}")
+            continue
 
+        if ingredient.startswith("minecraft:"):
             jei_recipe["slots"][f"container.{index}"] = {
                 "source": {
                     "type": "unjank:item",
@@ -180,11 +185,7 @@ def generate_jei_recipe(ctx: Context, recipe: Recipe):
                 }
             }
         elif ingredient.startswith("cnk:"):
-            if ingredient.startswith("cnk:any_"):
-                loot_table = ingredient.replace("cnk:", "cnk:technical/generics/")
-            else:
-                loot_table = ingredient.replace("cnk:", "cnk:food/")
-
+            loot_table = ingredient.replace("cnk:", "cnk:food/")
             if ctx.data.loot_tables.get(loot_table) is not None:
                 jei_recipe["slots"][f"container.{index}"] = {
                     "source": {
@@ -701,7 +702,7 @@ def get_item_id(ctx: Context, loot_table: dict) -> dict:
 
 def get_generic(ingredient: str) -> str:
     """Get a generic from an ingredient"""
-    item = str(ingredient.split(":")[1])
+    item = str(ingredient.split(":")[-1])
     item = item.removeprefix("any_")
     item = item.removesuffix("_cutlets")
     item = item.removesuffix("_fillets")

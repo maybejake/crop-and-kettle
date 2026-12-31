@@ -15,6 +15,10 @@ data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_
 execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
 
 data remove storage cnk:temp cooking_pot.slot
+data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_bounce"}].Slot
+execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
+
+data remove storage cnk:temp cooking_pot.slot
 data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_cat"}].Slot
 execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
 
@@ -32,6 +36,14 @@ execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remov
 
 data remove storage cnk:temp cooking_pot.slot
 data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_far"}].Slot
+execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
+
+data remove storage cnk:temp cooking_pot.slot
+data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_flurry"}].Slot
+execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
+
+data remove storage cnk:temp cooking_pot.slot
+data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_lava_chicken"}].Slot
 execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
 
 data remove storage cnk:temp cooking_pot.slot
@@ -76,10 +88,6 @@ execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remov
 
 data remove storage cnk:temp cooking_pot.slot
 data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_ward"}].Slot
-execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
-
-data remove storage cnk:temp cooking_pot.slot
-data modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:"minecraft:music_disc_lava_chicken"}].Slot
 execute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot
 
 data remove storage cnk:temp cooking_pot.slot

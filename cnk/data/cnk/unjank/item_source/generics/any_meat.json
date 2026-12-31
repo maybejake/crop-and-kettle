@@ -1,0 +1,10 @@
+{
+  "type": "unjank:group",
+  "items": [
+    "cnk:generics/beef_cutlets",
+    "cnk:generics/chicken_cutlets",
+    "cnk:generics/mutton_cutlets",
+    "cnk:generics/pork_cutlets",
+    "cnk:generics/rabbit_cutlets"
+  ]
+}

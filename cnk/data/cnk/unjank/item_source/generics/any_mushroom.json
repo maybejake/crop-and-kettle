@@ -1,0 +1,17 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:red_mushroom"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:brown_mushroom"
+      }
+    }
+  ]
+}
