@@ -33,6 +33,14 @@
         ]
       }
     },
+    "minecraft:music_disc_bounce": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {"items":"minecraft:music_disc_bounce"}
+        ]
+      }
+    },
     "minecraft:music_disc_cat": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
@@ -70,6 +78,14 @@
       "conditions": {
         "items": [
           {"items":"minecraft:music_disc_far"}
+        ]
+      }
+    },
+    "minecraft:music_disc_flurry": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {"items":"minecraft:music_disc_flurry"}
         ]
       }
     },
@@ -176,11 +192,13 @@
       "minecraft:music_disc_13",
       "minecraft:music_disc_5",
       "minecraft:music_disc_blocks",
+      "minecraft:music_disc_bounce",
       "minecraft:music_disc_cat",
       "minecraft:music_disc_chirp",
       "minecraft:music_disc_creator",
       "minecraft:music_disc_creator_music_box",
       "minecraft:music_disc_far",
+      "minecraft:music_disc_flurry",
       "minecraft:music_disc_mall",
       "minecraft:music_disc_mellohi",
       "minecraft:music_disc_otherside",

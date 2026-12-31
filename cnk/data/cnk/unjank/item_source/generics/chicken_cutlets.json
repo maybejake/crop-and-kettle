@@ -1,0 +1,15 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:chicken"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/chicken_cutlets"
+    }
+  ]
+}

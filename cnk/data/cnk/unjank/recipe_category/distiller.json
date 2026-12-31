@@ -1,0 +1,64 @@
+{
+  "menu_type": "minecraft:hopper",
+  "title": {"translate": "item.cnk.distiller"},
+  "icon": "cnk:tools/distiller",
+  "workstations": [
+    "cnk:tools/distiller"
+  ],
+  "background": {
+    "texture": "cnk:textures/gui/unjank/distiller.png",
+    "u": 0,
+    "v": 0,
+    "width": 196,
+    "height": 48,
+    "texture_width": 196,
+    "texture_height": 48
+  },
+  "slots": {
+    "container.0": {
+      "role": "input",
+      "x": 37,
+      "y": 28,
+      "slot": 0
+    },
+    "container.1": {
+      "role": "input",
+      "x": 55,
+      "y": 28,
+      "slot": 1
+    },
+    "container.2": {
+      "role": "input",
+      "x": 73,
+      "y": 28,
+      "slot": 2
+    },
+    "container.3": {
+      "role": "input",
+      "x": 91,
+      "y": 28,
+      "slot": 3
+    },
+    "container.4": {
+      "role": "input",
+      "x": 109,
+      "y": 28,
+      "slot": 4
+    },
+    "glass_bottle": {
+      "role": "output",
+      "x": 152,
+      "y": 3
+    },
+    "basin": {
+      "role": "output",
+      "x": 152,
+      "y": 28
+    },
+    "result": {
+      "role": "output",
+      "x": 177,
+      "y": 28
+    }
+  }
+}

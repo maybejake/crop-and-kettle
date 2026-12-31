@@ -1,0 +1,58 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:beetroot"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:carrot"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:potato"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:dried_kelp"
+      }
+    },
+    "cnk:generics/any_mushroom",
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:pumpkin"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:sea_pickle"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/tomato"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/corn"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/lettuce"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/chili_pepper"
+    }
+  ]
+}

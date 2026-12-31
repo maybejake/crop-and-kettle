@@ -1,0 +1,15 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:porkchop"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/pork_cutlets"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/water_bottle"
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:water_bucket"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:other/water_pail"
+    }
+  ]
+}

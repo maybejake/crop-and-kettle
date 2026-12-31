@@ -1,0 +1,22 @@
+{
+  "category": "cnk:cutting_board",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/cinnamon"
+      }
+    },
+    "knife": {
+      "source": "cnk:tools/knives"
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:acacia_log"
+        }
+      }
+    }
+  }
+}

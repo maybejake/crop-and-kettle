@@ -1,0 +1,63 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:wheat_seeds"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:pumpkin_seeds"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:melon_seeds"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:beetroot_seeds"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:torchflower_seeds"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/chili_pepper_seeds"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/coffee_cherries"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/corn_seeds"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/grape_seeds"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/lettuce_seeds"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/rice_seeds"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:seeds/tomato_seeds"
+    }
+  ]
+}

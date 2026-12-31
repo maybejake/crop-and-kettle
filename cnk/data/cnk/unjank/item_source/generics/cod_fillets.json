@@ -1,0 +1,15 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:cod"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/cod_fillets"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:apple"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:sweet_berries"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:melon_slice"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:glow_berries"
+      }
+    },
+    {
+      "type": "unjank:item",
+      "item": {
+        "id": "minecraft:chorus_fruit"
+      }
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "cnk:food/grapes"
+    }
+  ]
+}

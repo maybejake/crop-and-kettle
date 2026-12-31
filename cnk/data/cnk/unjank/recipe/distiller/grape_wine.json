@@ -1,0 +1,34 @@
+{
+  "category": "cnk:distiller",
+  "slots": {
+    "glass_bottle": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:glass_bottle"
+        }
+      }
+    },
+    "basin": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:tools/basin"
+      }
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/grape_wine"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/grapes"
+      }
+    },
+    "container.1": {
+      "source": "cnk:generics/water"
+    }
+  }
+}
