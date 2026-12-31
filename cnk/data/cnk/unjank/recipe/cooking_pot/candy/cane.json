@@ -1,0 +1,35 @@
+{
+  "category": "cnk:cooking_pot",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/candy/cane"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:sugar"
+        }
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:red_dye"
+        }
+      }
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:white_dye"
+        }
+      }
+    }
+  }
+}

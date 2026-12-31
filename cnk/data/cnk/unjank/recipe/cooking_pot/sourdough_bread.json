@@ -1,0 +1,17 @@
+{
+  "category": "cnk:cooking_pot",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/sourdough_bread"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/sourdough_dough"
+      }
+    }
+  }
+}

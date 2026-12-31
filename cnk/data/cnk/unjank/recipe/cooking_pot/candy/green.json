@@ -1,0 +1,27 @@
+{
+  "category": "cnk:cooking_pot",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/candy/green"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:green_dye"
+        }
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:sugar"
+        }
+      }
+    }
+  }
+}
