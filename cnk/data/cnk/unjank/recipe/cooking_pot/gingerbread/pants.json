@@ -1,0 +1,40 @@
+{
+  "category": "cnk:cooking_pot",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/gingerbread/pants"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/dough"
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:sugar"
+        }
+      }
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/cinnamon"
+      }
+    },
+    "container.3": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/ginger"
+      }
+    },
+    "container.4": {
+      "source": "cnk:generics/milk_bottle"
+    }
+  }
+}
