@@ -22,13 +22,13 @@
       }
     },
     "container.0": {
+      "source": "cnk:generics/water"
+    },
+    "container.1": {
       "source": {
         "type": "unjank:loot",
         "loot": "cnk:food/grapes"
       }
-    },
-    "container.1": {
-      "source": "cnk:generics/water"
     }
   }
 }

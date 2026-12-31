@@ -1,0 +1,25 @@
+{
+  "category": "cnk:cooking_pot",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:other/kebab_sword"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/kebab"
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:iron_sword"
+        }
+      }
+    }
+  }
+}

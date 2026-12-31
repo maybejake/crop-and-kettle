@@ -1,0 +1,36 @@
+{
+  "category": "cnk:distiller",
+  "slots": {
+    "glass_bottle": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:glass_bottle"
+        }
+      }
+    },
+    "basin": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:tools/basin"
+      }
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/glow_berry_wine"
+      }
+    },
+    "container.0": {
+      "source": "cnk:generics/water"
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:glow_berries"
+        }
+      }
+    }
+  }
+}

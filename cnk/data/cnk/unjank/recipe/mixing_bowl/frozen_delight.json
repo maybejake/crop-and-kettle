@@ -1,0 +1,33 @@
+{
+  "category": "cnk:mixing_bowl",
+  "slots": {
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/frozen_delight"
+      }
+    },
+    "container.0": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:cookie"
+        }
+      }
+    },
+    "container.1": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/ice_cream"
+      }
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:cookie"
+        }
+      }
+    }
+  }
+}

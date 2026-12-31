@@ -1,0 +1,48 @@
+{
+  "category": "cnk:distiller",
+  "slots": {
+    "glass_bottle": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:glass_bottle"
+        }
+      }
+    },
+    "basin": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:tools/basin"
+      }
+    },
+    "result": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "cnk:food/breezing_wine"
+      }
+    },
+    "container.0": {
+      "source": "cnk:generics/water"
+    },
+    
+    "container.1": {
+      "source": "cnk:generics/any_fruit"
+    },
+    "container.2": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:wind_charge"
+        }
+      }
+    },
+    "container.3": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:feather"
+        }
+      }
+    }
+  }
+}

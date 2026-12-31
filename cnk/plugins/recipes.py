@@ -196,7 +196,7 @@ def generate_jei_recipe(ctx: Context, recipe: Recipe):
             else:
                 LOGGER.warning(f"Unable to find ingredient loot table: {loot_table} for recipe {recipe.id}")
 
-    ctx.data[f"cnk:{recipe.id}"] = UnjankRecipe(jei_recipe)
+    ctx.data[f"cnk:{recipe.tool}/{recipe.id}"] = UnjankRecipe(jei_recipe)
 
 
 def generate_item_source(ctx: Context, recipe: Recipe):
